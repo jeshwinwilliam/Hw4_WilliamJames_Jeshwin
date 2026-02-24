@@ -1,0 +1,14 @@
+/Users/jeshwinwilliam/Desktop/hw4-csharp-basics/Exercise3/bin/Debug/net8.0/Exercise3
+/Users/jeshwinwilliam/Desktop/hw4-csharp-basics/Exercise3/bin/Debug/net8.0/Exercise3.deps.json
+/Users/jeshwinwilliam/Desktop/hw4-csharp-basics/Exercise3/bin/Debug/net8.0/Exercise3.runtimeconfig.json
+/Users/jeshwinwilliam/Desktop/hw4-csharp-basics/Exercise3/bin/Debug/net8.0/Exercise3.dll
+/Users/jeshwinwilliam/Desktop/hw4-csharp-basics/Exercise3/bin/Debug/net8.0/Exercise3.pdb
+/Users/jeshwinwilliam/Desktop/hw4-csharp-basics/Exercise3/obj/Debug/net8.0/Exercise3.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jeshwinwilliam/Desktop/hw4-csharp-basics/Exercise3/obj/Debug/net8.0/Exercise3.AssemblyInfoInputs.cache
+/Users/jeshwinwilliam/Desktop/hw4-csharp-basics/Exercise3/obj/Debug/net8.0/Exercise3.AssemblyInfo.cs
+/Users/jeshwinwilliam/Desktop/hw4-csharp-basics/Exercise3/obj/Debug/net8.0/Exercise3.csproj.CoreCompileInputs.cache
+/Users/jeshwinwilliam/Desktop/hw4-csharp-basics/Exercise3/obj/Debug/net8.0/Exercise3.dll
+/Users/jeshwinwilliam/Desktop/hw4-csharp-basics/Exercise3/obj/Debug/net8.0/refint/Exercise3.dll
+/Users/jeshwinwilliam/Desktop/hw4-csharp-basics/Exercise3/obj/Debug/net8.0/Exercise3.pdb
+/Users/jeshwinwilliam/Desktop/hw4-csharp-basics/Exercise3/obj/Debug/net8.0/Exercise3.genruntimeconfig.cache
+/Users/jeshwinwilliam/Desktop/hw4-csharp-basics/Exercise3/obj/Debug/net8.0/ref/Exercise3.dll
